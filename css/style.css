@@ -313,6 +313,48 @@ a {
 }
 
 
+
+
+.back-wrap {
+  margin-top: 60px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(0, 34, 48, .45);
+  color: var(--muted);
+  font-size: .92rem;
+  font-weight: 650;
+  transition: color .25s, border-color .25s, background .25s;
+}
+
+.back-btn span {
+  display: inline-block;
+  transition: transform .25s;
+}
+
+.back-btn:hover,
+.back-btn:focus-visible {
+  color: var(--text);
+  border-color: var(--strong);
+  background: rgba(255, 255, 255, .05);
+}
+
+.back-btn:hover span,
+.back-btn:focus-visible span {
+  transform: translateX(-3px);
+}
+
+
+
+
 /* ==========================================================================
    Sections
    ========================================================================== */
