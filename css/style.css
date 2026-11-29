@@ -544,6 +544,47 @@ a {
 }
 
 
+
+/* ==========================================================================
+   Captures d'écran (pages projet)
+   ========================================================================== */
+
+.screens {
+  display: flex;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.screens img {
+  display: block;
+  max-width: calc((100% - 32px) / 3);
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(145deg, rgba(0, 70, 100, .55), rgba(0, 34, 48, .75));
+}
+
+@media (max-width: 600px) {
+  .screens {
+    gap: 10px;
+  }
+
+  .screens img {
+    max-width: calc((100% - 20px) / 3);
+    border-radius: 12px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
 /* ==========================================================================
    Réseaux sociaux
    ========================================================================== */
