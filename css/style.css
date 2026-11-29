@@ -363,6 +363,15 @@ a {
 
 
 
+@media (max-width: 500px) {
+.back-wrap {
+  gap: 48px;
+  flex-direction: column-reverse;
+  align-items: start;
+}
+}
+
+
 
 /* ==========================================================================
    Sections
@@ -543,6 +552,12 @@ a {
   font-size: .84rem;
 }
 
+.meta .meta-status {
+  color: var(--blue);
+  border: 1px solid var(--blue);
+}
+
+
 
 
 /* ==========================================================================
@@ -557,7 +572,7 @@ a {
 
 .screens img {
   display: block;
-  max-width: calc((100% - 32px) / 3);
+  max-width: calc((100% - 130px) / 3);
   height: auto;
   border: 1px solid var(--line);
   border-radius: var(--radius);
