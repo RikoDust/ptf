@@ -591,6 +591,16 @@ a {
 }
 
 
+.screens--2 img {
+  margin-top: 24px;
+  max-width: 600px;
+}
+
+@media (max-width: 650px) {
+  .screens--2 img {
+    max-width: calc((100% - 15px) / 1);
+  }
+}
 
 
 
