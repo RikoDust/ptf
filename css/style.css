@@ -592,6 +592,7 @@ a {
 
 
 .screens--2 img {
+  border-radius: var(--radius);
   margin-top: 24px;
   max-width: 600px;
 }
