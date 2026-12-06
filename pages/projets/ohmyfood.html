@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Oh My Food — Projet portfolio</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="../../index.html">EP<span>.</span></a>
+
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+
+      <nav class="nav">
+        <a href="../../index.html">Accueil</a>
+        <a href="../projets.html">Projets</a>
+        <a href="../methode.html">Ma façon de travailler</a>
+        <a href="../competences.html">Compétences</a>
+        <a href="../a-propos.html">À propos</a>
+        <a href="../articles.html">Articles</a>
+        <a class="nav-cta" href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-hero">
+      <p class="eyebrow">Expérimentation · Site web</p>
+      <h1>Oh My Food</h1>
+      <p class="hero-intro">Projet consistant en la réalisation d'un site web d'une start-up proposant la commande de repas en ligne</p>
+    </section>
+
+
+    <section class="section content">
+
+      <div class="meta">
+        <span>HTML</span>
+        <span>SCSS</span>
+        <span>Animations</span>
+        <span class="meta-status">Site web</span>
+      </div>
+
+      <h2>Le contexte</h2>
+      <p>Dans le cadre de ma formation OpenClassrooms, j'ai réalisé Oh My Food, un projet d'intégration web autour d'une start-up proposant la commande de repas en ligne. L'objectif était de reproduire un site à partir d'une maquette fournie, tout en découvrant Sass et en travaillant les animations CSS.</p>
+
+      <h2>Intégrer une maquette</h2>
+      <p>Le site se compose d'une page d'accueil présentant le concept et quatre restaurants, ainsi que de quatre pages dédiées à leurs menus. Chaque restaurant dispose d'une présentation visuelle et d'un menu organisé en trois catégories : entrées, plats et desserts.</p>
+      <p>L'intégration devait respecter la maquette tout en proposant une adaptation responsive aux différents formats et orientations d'écran. Une attention particulière a également été portée à l'organisation des styles avec Sass, répartis en plusieurs catégories : base, composants, layout et pages.</p>
+
+      <h2>Animer les interactions</h2>
+      <p>Plusieurs animations CSS viennent enrichir l'expérience de navigation. La sélection d'un plat fait apparaître une coche animée, tandis que le cœur des favoris se remplit progressivement lors de son activation.</p>
+      <p>Un loader personnalisé, composé de trois points animés reprenant les couleurs du site, a également été créé librement pour accompagner le chargement de la page.</p>
+
+      <h2>Le résultat</h2>
+
+      <div class="screens reveal">
+        <img src="../../images/omf_accueil.png" alt="Accueil site oh my food"  loading="lazy">
+        <img src="../../images/omf_menu1.png" alt="Menu restaurant favoris"  loading="lazy">
+        <img src="../../images/omf_menu2.png" alt="Menu et plats restaurant"  loading="lazy">
+      </div>
+
+      <p>Ce projet m'a permis de travailler la structuration d'une intégration HTML/CSS, de découvrir Sass et d'approfondir l'utilisation des animations et transitions CSS. Il m'a également permis de mettre en pratique l'intégration responsive à partir d'une maquette existante.</p>
+
+
+
+
+      <div class="back-wrap">
+        <a class="back-btn" href="../projets.html">
+          <span aria-hidden="true">←</span> Retour aux projets
+        </a>
+
+        <a class="button" href="https://rikodust.github.io/Site_Oh_My_Food/index.html" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-globe" aria-hidden="true"></i>
+          Voir l'application
+        </a>
+      </div>
+
+
+    </section>
+
+  </main>
+
+
+
+<footer>
+  <div class="container">
+
+    <!-- Partie 1 : identité + réseaux -->
+    <div class="footer-top">
+      <div class="footer-info">
+        <strong>Emeric Pataut - Développeur web</strong>
+        <span>Site web et Application</span>
+        <a href="https://xn--emdev-dveloppement-web-h8b.fr/" target="_blank" rel="noopener noreferrer">EmDev – Développement web</a>
+      </div>
+
+      <ul class="footer-social">
+        <li>
+          <a href="https://www.linkedin.com/in/emeric-pataut/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/RikoDust" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/emdev_developpementweb/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Partie 2 : mentions -->
+    <div class="footer-bottom">
+      <p>Portfolio Emeric Pataut – Développeur web passionné par la création et l’utilité</p>
+      <p>Tous droits réservés - © <span data-year></span></p>
+      <p>
+        <a href="mentions-legales.html">Mentions légales et politique de confidentialité</a>
+        <span class="footer-sep">|</span>
+        <a href="plan-du-site.html">Plan du site</a>
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+
+
+  <script src="../../js/script.js"></script>
+  <script src="../../js/nav-script.js"></script>
+
+</body>
+
+</html>
