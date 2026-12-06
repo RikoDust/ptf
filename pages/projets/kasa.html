@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kasa — Projet portfolio</title>
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="../../index.html">EP<span>.</span></a>
+
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+
+      <nav class="nav">
+        <a href="../../index.html">Accueil</a>
+        <a href="../projets.html">Projets</a>
+        <a href="../methode.html">Ma façon de travailler</a>
+        <a href="../competences.html">Compétences</a>
+        <a href="../a-propos.html">À propos</a>
+        <a href="../articles.html">Articles</a>
+        <a class="nav-cta" href="../contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-hero">
+      <p class="eyebrow">Expérimentation · Site web</p>
+      <h1>Kasa</h1>
+      <p class="hero-intro">Projet consistant en la création d’une application web de location immobilière avec React</p>
+    </section>
+
+
+    <section class="section content">
+
+      <div class="meta">
+        <span>Vite</span>
+        <span>React</span>
+        <span>React router</span>
+        <span>NodeJS</span>
+        <span>Vercel</span>
+        <span class="meta-status">App web</span>
+      </div>
+
+      <h2>Le contexte</h2>
+      <p>Dans le cadre de ma formation OpenClassrooms, j'ai réalisé Kasa, une application web de location immobilière. Le projet consistait à développer l'ensemble du front-end à partir d'une maquette et d'un cahier des charges, avec pour objectif de découvrir React, de créer des composants réutilisables et de gérer l'affichage dynamique des données.</p>
+
+      <h2>Construire l'application</h2>
+      <p>J'ai développé l'application en partant de zéro, en organisant le front-end autour de plusieurs pages et composants React. La navigation est gérée avec React Router, permettant de passer de la liste des logements à leur fiche individuelle grâce à des routes dynamiques.</p>
+      <p>La page d'accueil présente les locations sous forme de cartes. Chaque logement dispose ensuite de sa propre page, regroupant les informations, les photos, les caractéristiques et les équipements associés.</p>
+
+
+
+
+
+      <h2>Afficher les logements</h2>
+      <p>Les informations sont récupérées depuis un serveur backend fourni pour le projet. Une requête permet de charger les données correspondant à l'identifiant du logement sélectionné, puis de les afficher dynamiquement dans la page.</p>
+      <p>Plusieurs interactions viennent compléter l'application : un carrousel d'images avec navigation circulaire et compteur, des menus accordéons pour consulter la description et les équipements, ainsi qu'un système de notation du propriétaire. Une page 404 permet également de gérer les logements introuvables.</p>
+      <p>L'ensemble de l'interface a été adapté aux formats mobiles et tablettes.</p>
+
+      <h2>Le résultat</h2>
+
+      <div class="screens--2 reveal">
+        <img src="../../images/kasa_accueil.png" alt="Accueil de l'application Kasa"  loading="lazy">
+
+      </div>
+
+      <p>Le projet est développé avec React et Vite, puis déployé sur Vercel. Il m'a permis de découvrir le fonctionnement de React, de structurer une application autour de composants réutilisables et de mettre en pratique la navigation et la récupération de données dynamiques.</p>
+
+
+
+
+      <div class="back-wrap">
+        <a class="back-btn" href="../projets.html">
+          <span aria-hidden="true">←</span> Retour aux projets
+        </a>
+
+        <a class="button" href="https://sitekasa.vercel.app/" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-globe" aria-hidden="true"></i>
+          Voir l'application
+        </a>
+      </div>
+
+
+    </section>
+
+  </main>
+
+
+
+<footer>
+  <div class="container">
+
+    <!-- Partie 1 : identité + réseaux -->
+    <div class="footer-top">
+      <div class="footer-info">
+        <strong>Emeric Pataut - Développeur web</strong>
+        <span>Site web et Application</span>
+        <a href="https://xn--emdev-dveloppement-web-h8b.fr/" target="_blank" rel="noopener noreferrer">EmDev – Développement web</a>
+      </div>
+
+      <ul class="footer-social">
+        <li>
+          <a href="https://www.linkedin.com/in/emeric-pataut/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/RikoDust" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/emdev_developpementweb/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Partie 2 : mentions -->
+    <div class="footer-bottom">
+      <p>Portfolio Emeric Pataut – Développeur web passionné par la création et l’utilité</p>
+      <p>Tous droits réservés - © <span data-year></span></p>
+      <p>
+        <a href="mentions-legales.html">Mentions légales et politique de confidentialité</a>
+        <span class="footer-sep">|</span>
+        <a href="plan-du-site.html">Plan du site</a>
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+
+
+  <script src="../../js/script.js"></script>
+  <script src="../../js/nav-script.js"></script>
+
+</body>
+
+</html>
