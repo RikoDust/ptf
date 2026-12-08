@@ -608,6 +608,44 @@ a {
 
 
 
+.photo-profil {
+  float: left;
+  width: 16rem;
+  margin: 0 2rem 1.5rem 0;
+}
+
+.photo-profil img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  object-fit: cover;
+}
+
+/* Le premier titre repasse sous la photo : seul le 1er paragraphe reste à droite */
+.content h2 {
+  clear: both;
+}
+
+/* Mobile : photo au-dessus, texte en dessous */
+@media (max-width: 600px) {
+  .photo-profil {
+    float: none;
+    width: 100%;
+    max-width: 14rem;
+    margin: 0 auto 1.5rem;
+  }
+}
+
+.intro {
+  margin-top: 6.5rem;
+}
+
+@media (max-width: 600px) {
+  .intro {
+    margin-top: 0;
+  }
+}
 
 
 
