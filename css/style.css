@@ -650,6 +650,136 @@ a {
 
 
 /* ==========================================================================
+   Formulaire de contact
+   ========================================================================== */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.contact-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+  max-width: 720px;
+}
+
+.form-row {
+  display: grid;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(0, 34, 48, .45);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  transition: border-color .25s, background .25s, box-shadow .25s;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: var(--muted);
+  opacity: .8;
+}
+
+.contact-form input:hover,
+.contact-form textarea:hover {
+  border-color: var(--strong);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--blue);
+  background: rgba(0, 34, 48, .7);
+  box-shadow: 0 0 0 3px rgba(74, 167, 255, .18);
+}
+
+/* Champ invalide (après tentative d'envoi) */
+.contact-form.was-validated input:invalid,
+.contact-form.was-validated textarea:invalid {
+  border-color: #ff6b6b;
+}
+
+.contact-form .button {
+  justify-self: start;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 750;
+}
+
+.contact-form .button:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+@media (min-width: 760px) {
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* --- Modale --- */
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(3, 10, 18, .75);
+  backdrop-filter: blur(6px);
+}
+
+.modal-content {
+  width: min(100%, 420px);
+  padding: 36px 32px;
+  text-align: center;
+  border: 1px solid var(--strong);
+  border-radius: var(--radius);
+  background: linear-gradient(145deg, rgba(0, 70, 100, .95), rgba(0, 34, 48, .98));
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .45);
+}
+
+.modal-content p {
+  margin: 0 0 24px;
+  color: var(--text);
+  font-size: 1.1rem;
+}
+
+.modal-content .button {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 750;
+}
+
+
+
+
+/* ==========================================================================
    Réseaux sociaux
    ========================================================================== */
 
